@@ -1,0 +1,12 @@
+# Python garbage
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local Data/Caches
+.pytest_cache/
+.DS_Store
+
+# Environment variables
+.env
